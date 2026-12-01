@@ -612,6 +612,7 @@ only practice
 | [0788-rotated-digits](https://github.com/kundankeshrii/DSA_2/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/kundankeshrii/DSA_2/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/kundankeshrii/DSA_2/tree/master/0877-stone-game) |
+| [1201-ugly-number-iii](https://github.com/kundankeshrii/DSA_2/tree/master/1201-ugly-number-iii) |
 | [1266-minimum-time-visiting-all-points](https://github.com/kundankeshrii/DSA_2/tree/master/1266-minimum-time-visiting-all-points) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/kundankeshrii/DSA_2/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1352-product-of-the-last-k-numbers](https://github.com/kundankeshrii/DSA_2/tree/master/1352-product-of-the-last-k-numbers) |
@@ -671,6 +672,7 @@ only practice
 | [0731-my-calendar-ii](https://github.com/kundankeshrii/DSA_2/tree/master/0731-my-calendar-ii) |
 | [0875-koko-eating-bananas](https://github.com/kundankeshrii/DSA_2/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/kundankeshrii/DSA_2/tree/master/1004-max-consecutive-ones-iii) |
+| [1201-ugly-number-iii](https://github.com/kundankeshrii/DSA_2/tree/master/1201-ugly-number-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/kundankeshrii/DSA_2/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/kundankeshrii/DSA_2/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kundankeshrii/DSA_2/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -1337,6 +1339,7 @@ only practice
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/kundankeshrii/DSA_2/tree/master/1201-ugly-number-iii) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/kundankeshrii/DSA_2/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/kundankeshrii/DSA_2/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3629-minimum-jumps-to-reach-end-via-prime-teleportation](https://github.com/kundankeshrii/DSA_2/tree/master/3629-minimum-jumps-to-reach-end-via-prime-teleportation) |
@@ -1404,6 +1407,7 @@ only practice
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/kundankeshrii/DSA_2/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/kundankeshrii/DSA_2/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 |  |
@@ -1413,4 +1417,20 @@ only practice
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/kundankeshrii/DSA_2/tree/master/0142-linked-list-cycle-ii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kundankeshrii/DSA_2/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kundankeshrii/DSA_2/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kundankeshrii/DSA_2/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kundankeshrii/DSA_2/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
