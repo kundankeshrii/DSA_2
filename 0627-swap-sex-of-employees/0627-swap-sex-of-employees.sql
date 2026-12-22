@@ -1,5 +1,2 @@
 update salary
-set sex=
-        case when sex='m' then 'f'
-        else 'm'
-end
+set sex=if(sex='m','f','m')
