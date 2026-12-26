@@ -617,6 +617,7 @@ only practice
 | [0202-happy-number](https://github.com/kundankeshrii/DSA_2/tree/master/0202-happy-number) |
 | [0224-basic-calculator](https://github.com/kundankeshrii/DSA_2/tree/master/0224-basic-calculator) |
 | [0268-missing-number](https://github.com/kundankeshrii/DSA_2/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/kundankeshrii/DSA_2/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/kundankeshrii/DSA_2/tree/master/0368-largest-divisible-subset) |
 | [0396-rotate-function](https://github.com/kundankeshrii/DSA_2/tree/master/0396-rotate-function) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kundankeshrii/DSA_2/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1460,4 +1461,8 @@ only practice
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/kundankeshrii/DSA_2/tree/master/1201-ugly-number-iii) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/kundankeshrii/DSA_2/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
