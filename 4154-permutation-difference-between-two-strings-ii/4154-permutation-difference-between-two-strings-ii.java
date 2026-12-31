@@ -2,7 +2,7 @@ class Solution {
     public long findPermutationDifference(String s, String t) {
         List<List<Integer>>listS=new ArrayList<>();
         List<List<Integer>>listT=new ArrayList<>();
-        for (int i = 0; i < 26; i++) {
+        for (int i =0; i < 26; i++) {
             listS.add(new ArrayList<>());
             listT.add(new ArrayList<>());
         }
