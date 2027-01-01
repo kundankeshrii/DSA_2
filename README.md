@@ -684,6 +684,7 @@ only practice
 | [0222-count-complete-tree-nodes](https://github.com/kundankeshrii/DSA_2/tree/master/0222-count-complete-tree-nodes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/kundankeshrii/DSA_2/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/kundankeshrii/DSA_2/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/kundankeshrii/DSA_2/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/kundankeshrii/DSA_2/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/kundankeshrii/DSA_2/tree/master/0300-longest-increasing-subsequence) |
 | [0713-subarray-product-less-than-k](https://github.com/kundankeshrii/DSA_2/tree/master/0713-subarray-product-less-than-k) |
@@ -1473,4 +1474,8 @@ only practice
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/kundankeshrii/DSA_2/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/kundankeshrii/DSA_2/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
