@@ -9,9 +9,18 @@ class Solution {
             }
         }
         int n=set.size();
-        if(n>=2){
-           return set.lower(set.last());
-        }  
-        return -1;
+        int max=-1;
+        for(int i:set){
+            if(i>max){
+                max=i;
+            }
+        }
+        int ans=-1;
+        for(int i:set){
+            if(i<max){
+                ans=i;
+            }
+        }
+        return ans==max?-1:ans;
     }
 }
